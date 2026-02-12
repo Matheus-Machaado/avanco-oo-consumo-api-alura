@@ -1,7 +1,7 @@
 from modelos.restaurante import Restaurante
 from modelos.cardapio.bebida import Bebida
 from modelos.cardapio.prato import Prato
-from teste import Sobremesa
+from modelos.cardapio.sobremesa import Sobremesa
 
 restaurante_praca = Restaurante("Praca", "Gourmet")
 bebida_suco = Bebida("Suco de Melancia", 5.0, "grande")
